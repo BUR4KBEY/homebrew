@@ -1,6 +1,6 @@
 cask "t3-code-fork" do
-  version "0.1.19-burak.10"
-  sha256 "dd4e90095366be1477452329530d74103b6ce647843706f10b85abfda9374d92"
+  version "0.1.19-burak.11"
+  sha256 "9bcd56a33b9acd6b738ff1f7cebbe0a3648ad76106080c42cad4d88cdc5b11dc"
 
   url "https://github.com/BUR4KBEY/t3code/releases/download/v#{version}/T3-Code-#{version}-arm64.dmg"
   name "T3 Code (BUR4KBEY fork)"
